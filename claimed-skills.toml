@@ -1,0 +1,5 @@
+# Skills that each resume names. `python3 library.py skills` shows which ones have a fact behind them.
+"gameplay" = ["C#", "C++", "TypeScript", "Unity Editor", "Wwise", "Godot", ".NET 8", "FishNet", "Git"]
+"technical-design" = ["Unreal Engine 5", "C++", "Blueprints", "Unity", "C#", "Godot", "GDScript", "Wwise", "Excel", "TypeScript", "Svelte", "Bun", "WebSockets", "FishNet", "Git"]
+"software" = ["TypeScript", "Python", "C#", "C++", "Svelte", "Bun", "WebSockets", ".NET 8", "Linux", "Docker", "Git", "GitHub Actions", "Unity", "Claude Code", "Codex"]
+"ai" = ["Python", "TypeScript", "C#", "C++", "Linux", "Docker", "Claude Code", "Codex", "Git", "GitHub Actions", "unittest", "NanoClaw", "Training image and video models on Linux"]

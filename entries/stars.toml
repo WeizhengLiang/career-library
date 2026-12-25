@@ -1,0 +1,70 @@
+kind = "project"
+name = "Fly Me 2 the Stars"
+role = "Technical Designer"
+date = "USC · Team of 2 · Spring 2026"
+visibility = "public"
+repo = "FlyyMe2TheMoon/FlyMe2TheStars (private, shared with one teammate)"
+notes = "Both members share the role Technical Designer. The teammate wrote most of the ship, planet and orbit code. Ask the teammate before showing code. AI agents helped with part of the code."
+
+[facts.camera]
+text = "Built a photo mode in **Unreal Engine 5 with C++ and Blueprints** for a space exploration story. Adjusting the exposure reveals hidden objects, and each photo records the discovery it shows."
+skills = ["Unreal Engine 5", "C++", "Blueprints", "Gameplay programming"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = ["Source/FlyMe2TheStars/Photography/PhotographyManager.cpp", "Source/FlyMe2TheStars/Discovery/DiscoverableComponent.h"]
+checked = "2026-12-25"
+
+[facts.dialogue]
+text = "Made the story wait for the player. Dialogue moves on when they enter orbit or photograph a discovery, and they can find each planet’s three discoveries **in any order**."
+skills = ["Unreal Engine 5", "C++", "Game design", "Narrative systems"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = ["Source/FlyMe2TheStars/Dialogue/DialogManager.cpp", "Content/Data/CSV/Exploration.csv", "commit b475618"]
+checked = "2026-12-25"
+
+[facts.pipeline]
+text = "Moved dialogue and its triggers into Google Sheets, so scenes could change without a C++ rebuild."
+skills = ["Unreal Engine 5", "Python", "Google Sheets", "Designer tools"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = ["docs/SHEET_SCHEMA.md", "scripts/pull_gamedata.py", "scripts/ue_import_dialog.py"]
+checked = "2026-12-25"
+
+[facts.flow]
+text = "Built the game flow in C++. It runs the story through named phases and sub-phases that are set in data tables."
+skills = ["Unreal Engine 5", "C++", "Narrative systems"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Source/FlyMe2TheStars/GameFlow/GameFlowManager.h", "Content/Data/CSV/Phases.csv"]
+checked = "2026-12-25"
+
+[facts.gallery]
+text = "Built the in-game photo gallery and viewfinder UI in C++ and UMG."
+skills = ["Unreal Engine 5", "C++", "Blueprints", "UI programming"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Source/FlyMe2TheStars/Photography/UI/GalleryWidget.cpp", "commit a711c56"]
+checked = "2026-12-25"
+
+[facts.belt]
+text = "Built the asteroid belt spawner. A fixed seed repeats the same layout."
+skills = ["Unreal Engine 5", "C++"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Source/FlyMe2TheStars/Meteoroid/AsteroidBeltManager.cpp"]
+checked = "2026-12-25"
+
+[facts.music]
+text = "Built a music manager that crossfades between tracks."
+skills = ["Unreal Engine 5", "C++"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Source/FlyMe2TheStars/Audio/MusicManager.cpp"]
+checked = "2026-12-25"

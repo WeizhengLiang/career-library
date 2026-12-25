@@ -1,0 +1,31 @@
+# Schools and courses. Grades come from the resumes. Check them against the transcript.
+
+[[school]]
+name = "University of Southern California"
+degree = "M.S. in Game Design and Development"
+date = "Expected May 2028"
+
+[[school]]
+name = "Rutgers University–New Brunswick"
+degree = "B.A. in Computer Science"
+date = "Jan 2024"
+
+[[course]]
+name = "Algorithms"
+grade = "A"
+note = ""
+
+[[course]]
+name = "Game Engine"
+grade = "A"
+note = ""
+
+[[course]]
+name = "Computer Animation and Simulation"
+grade = "A"
+note = ""
+
+[[course]]
+name = "Computer Architecture"
+grade = ""
+note = "Undergraduate. The owner did not take compilers or security, so never list them."

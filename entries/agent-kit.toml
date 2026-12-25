@@ -1,0 +1,36 @@
+kind = "project"
+name = "Agent Kit"
+role = "Creator & Developer"
+date = "Python"
+visibility = "public"
+
+[link]
+label = "GitHub"
+url = "https://github.com/WeizhengLiang/agent-kit"
+
+[facts.automation]
+text = "Created a Python toolkit that takes a GitHub issue through implementation, review and CI with Claude Code and Codex. Used it on two personal projects."
+skills = ["Python", "Claude Code", "Codex", "GitHub"]
+part = "mine"
+tracks = ["software", "ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.reviewer]
+text = "Wrote a harness that gives **AI reviewers** both clean patches and patches with known defects. It records which changes they block and which rule they cite."
+skills = ["Python", "Agent evaluation"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.checks]
+text = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds and checked that the reviewed commit still matched the one about to merge."
+skills = ["Python", "Git", "GitHub"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""

@@ -1,0 +1,131 @@
+kind = "job"
+name = "Masterworks Studios"
+role = "Co-founder & Technical Designer"
+date = "Austin, TX · Jul – Dec 2026"
+visibility = "public"
+
+[facts.turns]
+text = "Implemented turn order, movement and card effects for a hex-grid RPG in C# and .NET. Players and AI opponents use the same targeting and cost rules."
+skills = ["C#", ".NET 8", "Gameplay programming"]
+part = "mine"
+tracks = ["gameplay"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.previews]
+text = "Simulated each card on a copy of the battle. The Godot preview showed damage, movement and costs without changing the live encounter."
+skills = ["Godot", "C#", "Gameplay programming"]
+part = "mine"
+tracks = ["gameplay"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.dodge]
+text = "Designed a way to **dodge in turn-based combat**. Enemies commit to a target before attacking, so stepping out of reach can force a miss even if another hero is nearby."
+skills = ["Game design"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.warning]
+text = "Reworked attack warnings after QA found players missed them. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex."
+skills = ["Game design", "User feedback", "Godot"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.preview-api]
+text = "Connected Godot to the C# simulation through a read-only API. Players could preview a card’s damage and movement without changing the battle."
+skills = ["Godot", "C#", "API design"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.replay]
+text = "Cut a reference battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the initial state, random seed and inputs. Checked the game state after each replayed action to catch divergence."
+skills = ["C#", "Deterministic replay"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.autosave]
+text = "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.84 ms at p99** on the game thread, excluding disk I/O."
+skills = ["C#", ".NET 8", "Performance", "Multithreading"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.regression]
+text = "Built a Python regression suite for coding agents. Each trial starts from a historical bug in an isolated Git worktree and checks the patch against the original failure and previously passing tests."
+skills = ["Python", "Git", "Agent evaluation", "Testing"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.benchmark]
+text = "Turned past bug fixes into **Python benchmarks for LLM coding agents**. Each task pairs a broken revision with a test that fails there and passes on the known fix."
+skills = ["Python", "Agent evaluation"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.grader]
+text = "Ran each attempt in a fresh Git worktree. An independent grader applied the reference tests, so a patch could pass AI review and still fail for breaking existing behavior."
+skills = ["Python", "Git", "Agent evaluation"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.metrics]
+text = "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial."
+skills = ["Python", "Agent evaluation"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.scanner]
+text = "Paired **26 rules** with a Claude transcript scanner to flag skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call."
+skills = ["Python", "Claude Code", "Agent evaluation"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.evaluation]
+text = "Measured precision and recall by error category and checked agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites."
+skills = ["Python", "Agent evaluation", "Testing"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.linux]
+text = "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot."
+skills = ["C#", "Linux"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""

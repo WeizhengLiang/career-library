@@ -1,0 +1,108 @@
+kind = "project"
+name = "Doodle Cards"
+role = "Technical Director"
+date = "Spring 2026"
+visibility = "public"
+
+[link]
+label = "Game overview"
+url = "https://www.asa-games.com/doodle-cards/"
+
+[facts.playtest]
+text = "Built the shared screen for a drawing game played on phones. Extended the playtest console to simulate **up to six players and 200 battle events** without recruiting a group."
+skills = ["TypeScript", "Testing"]
+part = "mine"
+tracks = ["gameplay"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.effects]
+text = "Reclaimed pooled projectiles when animations stopped early and redrew trails every third frame, with a final update at the point of impact."
+skills = ["TypeScript", "Performance"]
+part = "mine"
+tracks = ["gameplay"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.tutorial]
+text = "Designed the first deal to **teach players where to look**. A card travels from the shared display to each phone, where a tap flips it over. Later rounds use a short reminder."
+skills = ["Game design", "Onboarding design"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.display]
+text = "Built the shared display in Svelte and connected it to phones over WebSockets. A returning player could check whether their vote counted without interrupting the group."
+skills = ["Svelte", "WebSockets"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.highlights]
+text = "Weighted lead changes and rank shifts so a comeback could win **Play of the Game** over a larger point gain."
+skills = ["Game design"]
+part = "mine"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.simulator]
+text = "Extended the playtest console to simulate two to six players and up to 200 battle events on demand."
+skills = ["Testing", "Designer tools"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.client]
+text = "Built the shared display for a multiplayer drawing game. Split client state into nine Svelte modules behind one API and loaded 24 screens on demand."
+skills = ["Svelte", "TypeScript"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.recovery]
+text = "Implemented **WebSocket recovery** in TypeScript and Bun. Reconnecting players could see whether their vote counted, while the shared screen restored the group’s drawings and battle events."
+skills = ["TypeScript", "Bun", "WebSockets"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.timer]
+text = "Fixed a race condition that advanced the round twice if a player acted as the timer expired. Added **130 tests** for disconnects, rejoins, screen refreshes and mid-round exits."
+skills = ["TypeScript", "Testing"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.tally]
+text = "Cut vote counting from **O(n²) to O(n)** per update with a hash map and cached the result for reconnects."
+skills = ["TypeScript", "Performance"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.drawing]
+text = "Switched four drawing surfaces to OffscreenCanvas snapshots and asynchronous PNG export to avoid reading pixels after each stroke."
+skills = ["TypeScript", "Performance"]
+part = "mine"
+tracks = ["software"]
+visibility = "public"
+evidence = []
+checked = ""

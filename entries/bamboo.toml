@@ -1,0 +1,14 @@
+kind = "job"
+name = "Shanghai Bamboo"
+role = "Software Engineer Intern"
+date = "Aug 2023 – Feb 2024"
+visibility = "public"
+
+[facts.launch]
+text = "Shipped Unity UI and in-game events for a mobile strategy game. Coordinated implementation with the Chengdu team during the final three weeks before launch."
+skills = ["Unity", "C#", "UI programming"]
+part = "mine"
+tracks = ["gameplay", "technical-design", "software"]
+visibility = "public"
+evidence = []
+checked = ""

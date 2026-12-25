@@ -1,0 +1,36 @@
+kind = "project"
+name = "Masterworks of Horror"
+role = "Technical Designer"
+date = "USC Advanced Games Project · Spring 2026"
+visibility = "public"
+
+[link]
+label = "Game"
+url = "https://masterworks-of-horror.itch.io/masterworks-of-horror-the-prologue"
+
+[facts.search]
+text = "Replaced the bot’s single-card rankings with **multi-step search**. It could now play a weaker card first to set up a stronger combination."
+skills = ["Game AI"]
+part = "mine"
+tracks = ["gameplay", "ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.invitation]
+text = "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**."
+skills = []
+part = "team"
+tracks = ["gameplay", "technical-design", "ai"]
+visibility = "public"
+evidence = []
+checked = ""
+
+[facts.game-design]
+text = "Co-designed cards and the tutorial for a 1v1 game in Unity. Implemented haptic feedback, redesigned replays and gave the bot **multi-step search** to plan card combos."
+skills = ["Unity", "Game design", "Game AI", "Onboarding design"]
+part = "shared"
+tracks = ["technical-design"]
+visibility = "public"
+evidence = []
+checked = ""

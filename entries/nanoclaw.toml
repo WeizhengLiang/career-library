@@ -1,0 +1,14 @@
+kind = "project"
+name = "Personal finance agent"
+role = "Independent project"
+date = "NanoClaw"
+visibility = "public"
+
+[facts.docker]
+text = "Run a private NanoClaw agent in **Docker** for personal finance tasks."
+skills = ["Docker", "NanoClaw"]
+part = "mine"
+tracks = ["ai"]
+visibility = "public"
+evidence = []
+checked = ""
