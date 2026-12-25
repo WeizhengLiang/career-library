@@ -1,0 +1,43 @@
+kind = "project"
+name = "Remfall"
+role = "Multiplayer programmer (owner must confirm the title)"
+date = "Jun – Aug 2026 (from the commits)"
+visibility = "private"
+repo = "Night-Beach-Studios/Remfall-SummerExperiments (private, about 8 contributors)"
+notes = "Ask the studio before naming the game in public. The owner has 36 commits, all on or before 2026-08-21. Others continued the networking code after that. Commit 179798b (2026-08-21) says that no two-machine session had run yet, so do not claim tests between two machines unless the owner confirms them. Two commits credit an AI agent."
+
+[facts.world]
+text = "Built the **FishNet** networking base for a two-player co-op game in Unity. The host sends a world recipe of about 30 bytes, and each machine generates the same terrain from it."
+skills = ["FishNet", "Unity", "C#", "Multiplayer networking", "Procedural generation"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Assets/Scripts/Net/FishNet/WorldManager.cs", "Assets/Scripts/Net/FishNet/WorldRecipeSerializer.cs", "commits 471109c, 63f9158, 0a60e25"]
+checked = "2026-12-25"
+
+[facts.rig]
+text = "Fixed remote players that drifted and then teleported. Only the owner's copy gets input and physics, and every other copy follows the network."
+skills = ["FishNet", "Unity", "C#", "Multiplayer networking"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Assets/Scripts/Net/FishNet/ControlRigSpawner.cs", "commits 550e7df, cd9963e, 974c3f0"]
+checked = "2026-12-25"
+
+[facts.determinism]
+text = "Moved terrain generation into a pure C# class and added tests that catch any change in its output."
+skills = ["Unity", "C#", "Testing", "Procedural generation"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Assets/Tests/EditMode/HeightmapGeneratorTests.cs", "commits 4b182ee, abfa8e0"]
+checked = "2026-12-25"
+
+[facts.painting]
+text = "Built the first version of synced watercolor painting, so players who join late see what is already painted. Teammates replaced it later."
+skills = ["FishNet", "Unity", "C#", "Multiplayer networking"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["commits 8bdd903, bf75f37", "later version: Assets/Scripts/Watercolor/Net/ColoringStateSyncer.cs by teammates"]
+checked = "2026-12-25"

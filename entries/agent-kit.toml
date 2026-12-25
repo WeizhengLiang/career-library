@@ -10,11 +10,11 @@ url = "https://github.com/WeizhengLiang/agent-kit"
 
 [facts.automation]
 text = "Created a Python toolkit that takes a GitHub issue through implementation, review and CI with Claude Code and Codex. Used it on two personal projects."
-skills = ["Python", "Claude Code", "Codex", "GitHub"]
+skills = ["Python", "Claude Code", "Codex", "GitHub", "GitHub Actions"]
 part = "mine"
 tracks = ["software", "ai"]
 visibility = "public"
-evidence = []
+evidence = [".github/workflows/ci.yml (GitHub Actions only)"]
 checked = ""
 
 [facts.reviewer]
