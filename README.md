@@ -18,7 +18,7 @@ This repo is private.
 | `skills` | The abilities that this fact proves |
 | `part` | `mine`, `shared` or `team` |
 | `tracks` | The resumes that use it now |
-| `visibility` | `public` or `private`. New facts start as `private` until the owner says yes |
+| `visibility` | `public` or `private`. New facts start as `private` until the owner says yes. A public job with only private facts shows its company, title and dates |
 | `evidence`, `checked` | Where the proof is, and the date when someone compared the claim with it. Empty means not checked yet |
 | `verdict`, `better` | The result of the check (`supported`, `confirmed` by the owner without public proof, `partly`, `not found`, `contradicted`), and a text that the proof supports |
 

@@ -56,7 +56,7 @@ def public(entries):
         if entry["visibility"] != "public":
             continue
         facts = {fid: f["text"] for fid, f in entry["facts"].items() if f["visibility"] == "public"}
-        if facts:
+        if facts or entry["kind"] == "job":  # a job may show only the company, title and dates
             out[slug] = {"name": entry["name"], "role": entry["role"], "date": entry["date"], "bullets": facts}
             if "link" in entry:
                 out[slug]["link"] = {"label": entry["link"]["label"], "url": entry["link"]["url"]}

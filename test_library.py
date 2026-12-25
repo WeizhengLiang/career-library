@@ -16,6 +16,11 @@ class Library(unittest.TestCase):
         self.assertIn("Built it.", text)
         self.assertNotIn("secret", text)
 
+    def test_job_without_public_facts_keeps_only_its_header(self):
+        job = {**ENTRY, "kind": "job", "facts": {"hidden": ENTRY["facts"]["hidden"]}}
+        self.assertEqual(library.public({"job": job}), {"job": {"name": "Game", "role": "Designer", "date": "2026", "bullets": {}}})
+        self.assertEqual(library.public({"game": {**job, "kind": "project"}}), {})
+
     def test_problems_are_found(self):
         self.assertEqual(library.problems({"game": ENTRY}), [])
         for change in ({"visibility": "maybe"}, {"part": "alone"}, {"tracks": ["art"]}, {"checked": "2026-12-25"}, {"text": "**odd"}):
