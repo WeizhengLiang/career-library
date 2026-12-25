@@ -11,15 +11,14 @@ label = "Game"
 url = "https://masterworks-of-horror.itch.io/masterworks-of-horror-the-prologue"
 
 [facts.search]
-text = "Replaced the bot’s single-card rankings with **multi-step search**. It could now play a weaker card first to set up a stronger combination."
+text = "Added **two-play lookahead search** to the hardest bots. They can play a weaker card first to set up a stronger combination."
 skills = ["Game AI"]
 part = "mine"
 tracks = ["gameplay", "ai"]
 visibility = "public"
 evidence = ["MOH: SimSearch.cs, SimulationForwardModel.cs, commit 48ba01a5", "it runs for four of seven story bosses and the hardest practice tier", "until 1cac5a38 (2026-10-11) it read the hidden hand of the opponent"]
 checked = "2026-12-25"
-verdict = "partly"
-better = "Added **two-play lookahead search** to the hardest bots. They can play a weaker card first to set up a stronger combination."
+verdict = "supported"
 
 [facts.invitation]
 text = "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**."
@@ -27,20 +26,19 @@ skills = []
 part = "team"
 tracks = ["gameplay", "technical-design", "ai"]
 visibility = "public"
-evidence = ["nothing in Git, on the game page or in web searches"]
+evidence = ["nothing in Git, on the game page or in web searches", "The owner has the invitation email (2026-12-25)"]
 checked = "2026-12-25"
-verdict = "not found"
+verdict = "confirmed"
 
 [facts.game-design]
-text = "Co-designed cards and the tutorial for a 1v1 game in Unity. Implemented haptic feedback, redesigned replays and gave the bot **multi-step search** to plan card combos."
+text = "Co-designed cards and built part of the tutorial for a 1v1 Unity game. Added haptic feedback, made replays reproduce matches reliably, and gave the hardest bots **two-play lookahead** to plan combos."
 skills = ["Unity", "Game design", "Game AI", "Onboarding design"]
 part = "shared"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = ["MOH: all 29 haptics commits, tutorial commits ed882df1 and f634deae, replay commits 0934c864 and fa3c41f8", "teammates built the replay recorder and most of the tutorial", "the card design needs a design document"]
+evidence = ["MOH: all 29 haptics commits, tutorial commits ed882df1 and f634deae, replay commits 0934c864 and fa3c41f8", "teammates built the replay recorder and most of the tutorial", "The owner confirmed the proposal, the work with choreographers or the card design (2026-12-25)"]
 checked = "2026-12-25"
-verdict = "partly"
-better = "Implemented haptic feedback, made replays reproduce matches reliably and built part of the tutorial for a 1v1 card game in Unity. Gave the hardest bots **two-play lookahead search** to plan card combos."
+verdict = "supported"
 
 [facts.harness]
 text = "Built an automated test that makes two bots play full matches against each other and gives the same result each time."

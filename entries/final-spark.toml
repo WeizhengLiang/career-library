@@ -1,19 +1,24 @@
 kind = "project"
 name = "Final Spark"
-role = "Prototype developer (owner must confirm the title)"
-date = "Jun – Aug 2026 (from the commits)"
-visibility = "private"
+role = "Technical Director"
+date = "MFA thesis · 2026–27"
+visibility = "public"
 repo = "Final-Spark-Games/Summer-Prototype and Final-Spark-Games/summer-unity-prototype (both public)"
-notes = "The owner wrote all 53 commits of the web prototype. The owner also wrote the first Unity version, a card game with automatic battles. It was removed on 2026-08-12. The current hex auto battler is a teammate's work: about 30,000 C# lines against 477 of the owner's. Never claim the hex auto battler. AI agents are credited on 27 of the owner's 29 Unity commits."
+notes = "The owner confirmed the title and the public name on 2026-12-25. The owner left for Austin in the summer, and continues on this project from January 2027. Commits: 2026-05-26 to 2026-08-14. The owner wrote all 53 commits of the web prototype. The owner also wrote the first Unity version, a card game with automatic battles. It was removed on 2026-08-12. The current hex auto battler is a teammate's work: about 30,000 C# lines against 477 of the owner's. Never claim the hex auto battler. AI agents are credited on 27 of the owner's 29 Unity commits."
+
+[link]
+label = "Web prototype"
+url = "https://final-spark-games.github.io/Summer-Prototype/"
 
 [facts.lab]
-text = "Built a **design lab** in Unity for a card battler. A designer edits a Google Sheet, reloads it in place, sees what changed, and fights the same saved battle again to compare."
+text = "Built a **design lab** in Unity for the first card-battler version. Designers could edit a Google Sheet, reload it in place and replay the same battle to compare."
 skills = ["Unity", "C#", "Designer tools", "Google Sheets", "Game design"]
 part = "mine"
-tracks = []
-visibility = "private"
+tracks = ["technical-design"]
+visibility = "public"
 evidence = ["summer-unity-prototype commit c4cd803", "commit 7d063d6"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.content]
 text = "Loaded cards, enemies and events from the designer's own spreadsheet. Card effects the game could not run yet were flagged instead of breaking the build."
@@ -23,15 +28,17 @@ tracks = []
 visibility = "private"
 evidence = ["summer-unity-prototype commits 252845d, 6e8a0bf, 540a950"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.sequencer]
-text = "Built a drag-and-drop editor in the web prototype, so a designer could order the fights and rewards of a run without code."
+text = "Built a drag-and-drop editor so designers could order fights and rewards **without code**."
 skills = ["JavaScript", "Designer tools", "Game design"]
 part = "mine"
-tracks = []
-visibility = "private"
+tracks = ["technical-design"]
+visibility = "public"
 evidence = ["Summer-Prototype commits e10c3a3, acf2ebe, 5ffd707"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.intent]
 text = "Showed enemy attacks before they land, first as one timer for each attacker, then as a single clear signal in the center."
@@ -41,3 +48,4 @@ tracks = []
 visibility = "private"
 evidence = ["Summer-Prototype commits 96a2813, a6802b3, b403f1f"]
 checked = "2026-12-25"
+verdict = "supported"

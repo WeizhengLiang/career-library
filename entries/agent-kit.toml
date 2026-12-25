@@ -29,12 +29,11 @@ checked = "2026-12-25"
 verdict = "supported"
 
 [facts.checks]
-text = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds and checked that the reviewed commit still matched the one about to merge."
+text = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds, and checked that nothing unreviewed was merged except updates from main."
 skills = ["Python", "Git", "GitHub"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
 evidence = ["autopilot_review.py, merge_pr.py:200"]
 checked = "2026-12-25"
-verdict = "partly"
-better = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds, and checked that nothing unreviewed was merged except updates from main."
+verdict = "supported"

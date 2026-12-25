@@ -14,6 +14,7 @@ tracks = ["technical-design"]
 visibility = "public"
 evidence = ["Source/FlyMe2TheStars/Photography/PhotographyManager.cpp", "Source/FlyMe2TheStars/Discovery/DiscoverableComponent.h"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.dialogue]
 text = "Made the story wait for the player. Dialogue moves on when they enter orbit or photograph a discovery, and they can find each planet’s three discoveries **in any order**."
@@ -23,15 +24,17 @@ tracks = ["technical-design"]
 visibility = "public"
 evidence = ["Source/FlyMe2TheStars/Dialogue/DialogManager.cpp", "Content/Data/CSV/Exploration.csv", "commit b475618"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.pipeline]
 text = "Moved dialogue and its triggers into Google Sheets, so scenes could change without a C++ rebuild."
 skills = ["Unreal Engine 5", "Python", "Google Sheets", "Designer tools"]
 part = "mine"
-tracks = ["technical-design"]
+tracks = []
 visibility = "public"
 evidence = ["docs/SHEET_SCHEMA.md", "scripts/pull_gamedata.py", "scripts/ue_import_dialog.py"]
 checked = "2026-12-25"
+verdict = "supported"
 
 [facts.flow]
 text = "Built the game flow in C++. It runs the story through named phases and sub-phases that are set in data tables."
