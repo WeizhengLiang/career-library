@@ -3,6 +3,8 @@ name = "Masterworks of Horror"
 role = "Technical Designer"
 date = "USC Advanced Games Project · Spring 2026"
 visibility = "public"
+repo = "Masterworks-of-Horror/MOH (private)"
+notes = "562 commits by the owner on main, from 2026-01-31 to 2026-10-14. 452 credit Claude, but the itch.io page says that no generative AI was used. The search work started in June 2026, so Spring 2026 is too narrow."
 
 [link]
 label = "Game"
@@ -14,8 +16,10 @@ skills = ["Game AI"]
 part = "mine"
 tracks = ["gameplay", "ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["MOH: SimSearch.cs, SimulationForwardModel.cs, commit 48ba01a5", "it runs for four of seven story bosses and the hardest practice tier", "until 1cac5a38 (2026-10-11) it read the hidden hand of the opponent"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Added **two-play lookahead search** to the hardest bots. They can play a weaker card first to set up a stronger combination."
 
 [facts.invitation]
 text = "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**."
@@ -23,8 +27,9 @@ skills = []
 part = "team"
 tracks = ["gameplay", "technical-design", "ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["nothing in Git, on the game page or in web searches"]
+checked = "2026-12-25"
+verdict = "not found"
 
 [facts.game-design]
 text = "Co-designed cards and the tutorial for a 1v1 game in Unity. Implemented haptic feedback, redesigned replays and gave the bot **multi-step search** to plan card combos."
@@ -32,5 +37,25 @@ skills = ["Unity", "Game design", "Game AI", "Onboarding design"]
 part = "shared"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["MOH: all 29 haptics commits, tutorial commits ed882df1 and f634deae, replay commits 0934c864 and fa3c41f8", "teammates built the replay recorder and most of the tutorial", "the card design needs a design document"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Implemented haptic feedback, made replays reproduce matches reliably and built part of the tutorial for a 1v1 card game in Unity. Gave the hardest bots **two-play lookahead search** to plan card combos."
+
+[facts.harness]
+text = "Built an automated test that makes two bots play full matches against each other and gives the same result each time."
+skills = ["Unity", "C#", "Game AI", "Automated testing"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["HeadlessBotVsBotSmokeTest.cs: 2,091 lines, all by the owner", "commit b25954bf"]
+checked = "2026-12-25"
+
+[facts.parity]
+text = "Checked the bot's fast match simulator against the real game engine with exact comparison tests."
+skills = ["C#", "Automated testing", "Simulation"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["SimulationParityTest.cs: all by the owner", "commit c8bd788b"]
+checked = "2026-12-25"
