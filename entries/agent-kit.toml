@@ -14,8 +14,9 @@ skills = ["Python", "Claude Code", "Codex", "GitHub", "GitHub Actions"]
 part = "mine"
 tracks = ["software", "ai"]
 visibility = "public"
-evidence = [".github/workflows/ci.yml (GitHub Actions only)"]
-checked = ""
+evidence = ["workers/autopilot.py", ".github/workflows/ci.yml", "merged PRs in pokerlab and 3d_experiment_w_sculta"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.reviewer]
 text = "Wrote a harness that gives **AI reviewers** both clean patches and patches with known defects. It records which changes they block and which rule they cite."
@@ -23,8 +24,9 @@ skills = ["Python", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["workers/review_eval.py", "no result data found, so claim no results"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.checks]
 text = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds and checked that the reviewed commit still matched the one about to merge."
@@ -32,5 +34,7 @@ skills = ["Python", "Git", "GitHub"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["autopilot_review.py, merge_pr.py:200"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Kept advisory comments from blocking merges. Limited automated fixes to two rounds, and checked that nothing unreviewed was merged except updates from main."

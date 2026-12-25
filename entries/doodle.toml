@@ -3,6 +3,8 @@ name = "Doodle Cards"
 role = "Technical Director"
 date = "Spring 2026"
 visibility = "public"
+repo = "DoodleCards/doodle-cards (private)"
+notes = "The owner made 343 of 474 commits, from 2026-02-06 to 2026-05-07. 260 of them carry an AI credit or agent task marker. The repo does not name the title Technical Director, so the owner must confirm it."
 
 [link]
 label = "Game overview"
@@ -14,8 +16,10 @@ skills = ["TypeScript", "Testing"]
 part = "mine"
 tracks = ["gameplay"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commits d96d48a, 0ee6ac1", "a teammate created the tool in c6be7f4"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Extended the team's developer toolbar for a drawing game played on phones, with mock data for **two to six players** and a visual stress test of up to 200 battle cards."
 
 [facts.effects]
 text = "Reclaimed pooled projectiles when animations stopped early and redrew trails every third frame, with a final update at the point of impact."
@@ -23,8 +27,9 @@ skills = ["TypeScript", "Performance"]
 part = "mine"
 tracks = ["gameplay"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["vfx.ts", "commits 73053e1, 4aeb2c5"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.tutorial]
 text = "Designed the first deal to **teach players where to look**. A card travels from the shared display to each phone, where a tap flips it over. Later rounds use a short reminder."
@@ -32,8 +37,9 @@ skills = ["Game design", "Onboarding design"]
 part = "mine"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["tutorialDeal.ts", "commits 1180de6, 84a78b7", "the script came from a CSV with an unknown author"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.display]
 text = "Built the shared display in Svelte and connected it to phones over WebSockets. A returning player could check whether their vote counted without interrupting the group."
@@ -41,8 +47,10 @@ skills = ["Svelte", "WebSockets"]
 part = "mine"
 tracks = []
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commits f4dd1b7, 6d0a170", "the owner has 53% of the display screens and 33% of the first WebSocket client"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Created the first version of the shared display in Svelte and led its development. Added a rejoin flow that shows returning players whether they had voted."
 
 [facts.highlights]
 text = "Weighted lead changes and rank shifts so a comeback could win **Play of the Game** over a larger point gain."
@@ -50,8 +58,9 @@ skills = ["Game design"]
 part = "mine"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["potg.ts", "commit d234e3a"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.simulator]
 text = "Extended the playtest console to simulate two to six players and up to 200 battle events on demand."
@@ -59,8 +68,10 @@ skills = ["Testing", "Designer tools"]
 part = "mine"
 tracks = []
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commits d96d48a, 0ee6ac1"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Extended the team's developer toolbar with mock data for two to six players and a visual stress test of up to 200 battle cards."
 
 [facts.client]
 text = "Built the shared display for a multiplayer drawing game. Split client state into nine Svelte modules behind one API and loaded 24 screens on demand."
@@ -68,8 +79,10 @@ skills = ["Svelte", "TypeScript"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["lib/state", "commits bdfa3a9, cd8c533"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Split client state for a multiplayer drawing game into nine Svelte modules behind one API, and loaded 24 phone and display screens on demand."
 
 [facts.recovery]
 text = "Implemented **WebSocket recovery** in TypeScript and Bun. Reconnecting players could see whether their vote counted, while the shared screen restored the group’s drawings and battle events."
@@ -77,8 +90,10 @@ skills = ["TypeScript", "Bun", "WebSockets"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commits 6d0a170, c981a57, 05aad3b", "a teammate wrote the reconnect loop in bb36539 and the grace period in f0a8a52"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Built the **rejoin protocol** on top of the team's WebSocket reconnect, in TypeScript and Bun. Returning players could see whether they had voted, while the shared screen restored drawings and battle events."
 
 [facts.timer]
 text = "Fixed a race condition that advanced the round twice if a player acted as the timer expired. Added **130 tests** for disconnects, rejoins, screen refreshes and mid-round exits."
@@ -86,8 +101,10 @@ skills = ["TypeScript", "Testing"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commit 076f3d8", "rejoin 46, displayRejoin 33, midGameLeave 27, disconnect 24 tests"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Fixed a timer bug that could advance the round repeatedly after a battle. Wrote **130 tests** for disconnects, rejoins, screen refreshes and mid-game exits."
 
 [facts.tally]
 text = "Cut vote counting from **O(n²) to O(n)** per update with a hash map and cached the result for reconnects."
@@ -95,8 +112,10 @@ skills = ["TypeScript", "Performance"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commit 24fdb1a", "a room has at most six players, so the gain is very small"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Replaced a nested vote count with a single pass, and cached the drawings sent to reconnecting players."
 
 [facts.drawing]
 text = "Switched four drawing surfaces to OffscreenCanvas snapshots and asynchronous PNG export to avoid reading pixels after each stroke."
@@ -104,5 +123,7 @@ skills = ["TypeScript", "Performance"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["commits 2631852, 768c691"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Moved undo history on four drawing surfaces to OffscreenCanvas snapshots, which removed a full pixel read per stroke, and made PNG export asynchronous."

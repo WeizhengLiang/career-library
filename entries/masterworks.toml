@@ -3,6 +3,8 @@ name = "Masterworks Studios"
 role = "Co-founder & Technical Designer"
 date = "Austin, TX · Jul – Dec 2026"
 visibility = "public"
+repo = "Masterworks-Studios/last-page and last-page-demos (private). Review copies: /Volumes/ExtSSD/resume-review-masterworks"
+notes = "The game is The Last Page. The owner has 7,856 of about 9,500 commits, from 2026-09-15 to 2026-11-28. The first commit by the owner in masterworks-social is 2026-09-08. In the Masterworks of Horror repo the owner has 140 commits in June 2026, none in July and 13 in August, so the July start needs other proof. The project was cancelled on 2026-11-30. The title Co-founder needs proof from outside Git. 93% of the commits credit or mention an AI agent."
 
 [facts.turns]
 text = "Implemented turn order, movement and card effects for a hex-grid RPG in C# and .NET. Players and AI opponents use the same targeting and cost rules."
@@ -10,8 +12,9 @@ skills = ["C#", ".NET 8", "Gameplay programming"]
 part = "mine"
 tracks = ["gameplay"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: Location.Turn.cs, Location.Movement.cs, CardPlay.cs", "Location.Automation.cs:460"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.previews]
 text = "Simulated each card on a copy of the battle. The Godot preview showed damage, movement and costs without changing the live encounter."
@@ -19,8 +22,9 @@ skills = ["Godot", "C#", "Gameplay programming"]
 part = "mine"
 tracks = ["gameplay"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: sim/10-Doors/Preview/CardPreview.cs"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.dodge]
 text = "Designed a way to **dodge in turn-based combat**. Enemies commit to a target before attacking, so stepping out of reach can force a miss even if another hero is nearby."
@@ -28,8 +32,10 @@ skills = ["Game design"]
 part = "mine"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page-demos: pending/core-intent.md, PlannedTargetTests.cs test E8", "a teammate wrote the base enemy-intent engine: Location.EnemyIntent.cs, record 59"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Extended the enemy-intent system so that enemies keep their planned target. **Stepping out of reach forces a miss**, even if another hero is nearby."
 
 [facts.warning]
 text = "Reworked attack warnings after QA found players missed them. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex."
@@ -37,8 +43,9 @@ skills = ["Game design", "User feedback", "Godot"]
 part = "mine"
 tracks = ["technical-design"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page-demos: commits 06a1bba6, e81bf343", "the owner must confirm that QA means real testers, not an AI session"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.preview-api]
 text = "Connected Godot to the C# simulation through a read-only API. Players could preview a card’s damage and movement without changing the battle."
@@ -46,8 +53,9 @@ skills = ["Godot", "C#", "API design"]
 part = "mine"
 tracks = []
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: bridge/PresentationQueries.cs", "same work as previews, so use only one of them"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.replay]
 text = "Cut a reference battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the initial state, random seed and inputs. Checked the game state after each replayed action to catch divergence."
@@ -55,8 +63,10 @@ skills = ["C#", "Deterministic replay"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: battle-system-markdown/34-single-source-rules.md:738, commit abf394162"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the game state after each replayed action to catch divergence."
 
 [facts.autosave]
 text = "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.84 ms at p99** on the game thread, excluding disk I/O."
@@ -64,8 +74,10 @@ skills = ["C#", ".NET 8", "Performance", "Multithreading"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: 34-single-source-rules.md:1443, commit a2c77849e", "0.84 is the low end of three runs, and 0.86 is the final result"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.86 ms at p99** on the game thread, excluding disk I/O."
 
 [facts.regression]
 text = "Built a Python regression suite for coding agents. Each trial starts from a historical bug in an isolated Git worktree and checks the patch against the original failure and previously passing tests."
@@ -73,8 +85,10 @@ skills = ["Python", "Git", "Agent evaluation", "Testing"]
 part = "mine"
 tracks = ["software"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: pipeline/tools/pipeline_replay/run.py, grade.py"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Built a Python regression suite for coding agents. Each trial starts from the code before a past merged change, in an isolated Git worktree, and checks the patch against that change's tests and previously passing tests."
 
 [facts.benchmark]
 text = "Turned past bug fixes into **Python benchmarks for LLM coding agents**. Each task pairs a broken revision with a test that fails there and passes on the known fix."
@@ -82,8 +96,10 @@ skills = ["Python", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: pipeline/tools/pipeline_replay/README.md, mine.py"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Turned past merged changes into **Python benchmarks for LLM coding agents**. Each task pairs the earlier revision with a test that fails there and passes on the known change."
 
 [facts.grader]
 text = "Ran each attempt in a fresh Git worktree. An independent grader applied the reference tests, so a patch could pass AI review and still fail for breaking existing behavior."
@@ -91,8 +107,9 @@ skills = ["Python", "Git", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: grade.py:2698", "regression, benchmark and grader describe one tool"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.metrics]
 text = "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial."
@@ -100,8 +117,9 @@ skills = ["Python", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: report.py:591, commits 060669ea9, c0f2d87ab", "pass@1 is a mean over repeated trials"]
+checked = "2026-12-25"
+verdict = "supported"
 
 [facts.scanner]
 text = "Paired **26 rules** with a Claude transcript scanner to flag skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call."
@@ -109,8 +127,10 @@ skills = ["Python", "Claude Code", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: qa/transcript_rules.py, transcript_llm_scan.py:397", "the 26 rules catch command mistakes, and the model scan finds skipped reviews and unsupported claims"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call."
 
 [facts.evaluation]
 text = "Measured precision and recall by error category and checked agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites."
@@ -118,8 +138,10 @@ skills = ["Python", "Agent evaluation", "Testing"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["agent-pipeline: qa/transcript_label_check.py", "329 tests counted at commit 073cc5d"]
+checked = "2026-12-25"
+verdict = "partly"
+better = "Built a checker that reports precision and recall by error category and agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites."
 
 [facts.linux]
 text = "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot."
@@ -127,5 +149,6 @@ skills = ["C#", "Linux"]
 part = "mine"
 tracks = ["ai"]
 visibility = "public"
-evidence = []
-checked = ""
+evidence = ["last-page: 18-ci-coverage-review.md:678, 04-decisions.md:11679"]
+checked = "2026-12-25"
+verdict = "supported"

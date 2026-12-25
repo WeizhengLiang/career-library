@@ -20,6 +20,7 @@ This repo is private.
 | `tracks` | The resumes that use it now |
 | `visibility` | `public` or `private`. New facts start as `private` until the owner says yes |
 | `evidence`, `checked` | Where the proof is, and the date when someone compared the claim with it. Empty means not checked yet |
+| `verdict`, `better` | The result of the check (`supported`, `partly`, `not found`, `contradicted`), and a text that the proof supports |
 
 Phone, email, address, transcript and work authorization do not belong here. Keep them in a local ignored file.
 Application status belongs in `applications`.

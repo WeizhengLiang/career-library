@@ -1,0 +1,43 @@
+kind = "project"
+name = "Final Spark"
+role = "Prototype developer (owner must confirm the title)"
+date = "Jun – Aug 2026 (from the commits)"
+visibility = "private"
+repo = "Final-Spark-Games/Summer-Prototype and Final-Spark-Games/summer-unity-prototype (both public)"
+notes = "The owner wrote all 53 commits of the web prototype. The owner also wrote the first Unity version, a card game with automatic battles. It was removed on 2026-08-12. The current hex auto battler is a teammate's work: about 30,000 C# lines against 477 of the owner's. Never claim the hex auto battler. AI agents are credited on 27 of the owner's 29 Unity commits."
+
+[facts.lab]
+text = "Built a **design lab** in Unity for a card battler. A designer edits a Google Sheet, reloads it in place, sees what changed, and fights the same saved battle again to compare."
+skills = ["Unity", "C#", "Designer tools", "Google Sheets", "Game design"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["summer-unity-prototype commit c4cd803", "commit 7d063d6"]
+checked = "2026-12-25"
+
+[facts.content]
+text = "Loaded cards, enemies and events from the designer's own spreadsheet. Card effects the game could not run yet were flagged instead of breaking the build."
+skills = ["Unity", "C#", "Google Sheets", "Designer tools"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["summer-unity-prototype commits 252845d, 6e8a0bf, 540a950"]
+checked = "2026-12-25"
+
+[facts.sequencer]
+text = "Built a drag-and-drop editor in the web prototype, so a designer could order the fights and rewards of a run without code."
+skills = ["JavaScript", "Designer tools", "Game design"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Summer-Prototype commits e10c3a3, acf2ebe, 5ffd707"]
+checked = "2026-12-25"
+
+[facts.intent]
+text = "Showed enemy attacks before they land, first as one timer for each attacker, then as a single clear signal in the center."
+skills = ["JavaScript", "Game design", "UI programming"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["Summer-Prototype commits 96a2813, a6802b3, b403f1f"]
+checked = "2026-12-25"

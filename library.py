@@ -37,6 +37,8 @@ def problems(entries):
                 found.append(f"{where}: unknown track")
             if fact["checked"] and not fact["evidence"]:
                 found.append(f"{where}: checked, but no evidence is named")
+            if fact.get("verdict", "supported") not in ("supported", "partly", "not found", "contradicted"):
+                found.append(f"{where}: unknown verdict")
             if fact["text"].count("**") % 2:
                 found.append(f"{where}: unpaired bold marker")
     return found
@@ -115,6 +117,10 @@ def main():
         sys.exit("\n".join(found))
     if args.command == "check":
         facts = [f for e in entries.values() for f in e["facts"].values()]
+        for slug, entry in entries.items():
+            for fid, fact in entry["facts"].items():
+                if fact["visibility"] == "public" and fact.get("verdict", "supported") != "supported":
+                    print(f"{fact['verdict']}: {slug}.{fid} is public" + (", a better text is ready" if fact.get("better") else ""))
         print(f"OK: {len(entries)} entries, {len(facts)} facts, {sum(bool(f['checked']) for f in facts)} checked against evidence")
     elif args.command == "skills":
         skills()
