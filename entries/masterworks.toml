@@ -145,3 +145,23 @@ visibility = "public"
 evidence = ["last-page: 18-ci-coverage-review.md:678, 04-decisions.md:11679"]
 checked = "2026-12-25"
 verdict = "supported"
+
+[facts.architecture]
+text = "Designed and led the restructuring of a C# battle simulation from 57 files in one namespace into **21 modules in 10 layers**. A test fails when a module uses one in its own or a higher layer."
+skills = ["C#", "Software architecture", "Testing"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["last-page: battle-system-markdown/36-sim-module-boundaries.md, commits 3ac15a6a4, 01f341f50, d926f0f2f", "17 wrong-way type pairs went to 0", "it covers sim/ only, so never say the whole codebase", "coding agents wrote the code of the two checked commits, so say designed and led"]
+checked = "2026-12-26"
+verdict = "supported"
+
+[facts.sheets]
+text = "Built the tools that check and import the designers' **spreadsheets** for cards, turn phases, combat rules and enemy abilities. Any mistake stops the import and names its cell."
+skills = ["C#", ".NET 8", "Designer tools", "Excel"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["last-page: designer-tools/README.md", "272 of 277 commits in designer-tools are the owner's", "a teammate wrote the level editor screen", "the card designer and the Encounter Lab were removed on 2026-11-01"]
+checked = "2026-12-26"
+verdict = "supported"

@@ -4,7 +4,7 @@ role = "Gameplay Tools Programmer"
 date = "USC thesis team · Sep 2025 – Apr 2026"
 visibility = "public"
 repo = "All-Good-Things main repo and System-Reconstruct (private)"
-notes = "58 commits by the owner in the main repo, from 2025-09-25 to 2026-04-30, almost none with an AI credit. The owner also wrote all 27 commits of the TouchDesigner pose link in System-Reconstruct."
+notes = "58 commits by the owner in the main repo, from 2025-09-25 to 2026-04-30, almost none with an AI credit. The owner also wrote all 27 commits of the TouchDesigner pose link in System-Reconstruct. The official page https://wangbern.github.io/Scheherazade-Games/allgoodthings/ credits the owner under Engineers, so use a title that fits, such as Engineer, gameplay tools."
 
 [link]
 label = "Team page"
@@ -88,4 +88,14 @@ tracks = ["software"]
 visibility = "public"
 evidence = ["AGT main repo: commit 7f8abba", "an import creates a new asset, so it is not a live two-way editor", "The owner confirmed the proposal, the work with choreographers or the card design (2026-12-25)"]
 checked = "2026-12-25"
+verdict = "supported"
+
+[facts.rebuild]
+text = "Rebuilt the body tracking input and the sequence system for a webcam dance game in Unity. One event-driven runner replaced separate timer and pose scripts."
+skills = ["Unity", "C#", "Software architecture", "Pose input"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["System-Reconstruct: the owner is the only contributor, 2025-09-28 to 2025-10-18", "AGT main repo: commits 57fbfd57 to 265798f3, 7cbde239", "it covers input and sequences only, so never say the whole codebase"]
+checked = "2026-12-26"
 verdict = "supported"

@@ -4,7 +4,7 @@ role = "Technical Designer"
 date = "USC · Team of 2 · Feb 2026 – May 2026"
 visibility = "public"
 repo = "FlyyMe2TheMoon/FlyMe2TheStars (private, shared with one teammate)"
-notes = "Both members share the role Technical Designer. The teammate wrote most of the ship, planet and orbit code. Ask the teammate before showing code. AI agents helped with part of the code."
+notes = "Both members share the role Technical Designer. The teammate wrote most of the ship, planet and orbit code. Ask the teammate before showing code. AI agents helped with part of the code. Public page with trailer: https://weizhengliang.itch.io/fly-me-2-the-stars."
 
 [facts.camera]
 text = "Built a photo mode in **Unreal Engine 5 with C++ and Blueprints** for a space exploration story. Adjusting the exposure reveals hidden objects, and each photo records the discovery it shows."
