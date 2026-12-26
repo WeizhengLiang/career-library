@@ -165,3 +165,13 @@ visibility = "private"
 evidence = ["last-page: designer-tools/README.md", "272 of 277 commits in designer-tools are the owner's", "a teammate wrote the level editor screen", "the card designer and the Encounter Lab were removed on 2026-11-01"]
 checked = "2026-12-26"
 verdict = "supported"
+
+[facts.contract]
+text = "Wrote and maintained the versioned **contract** between the C# engine and the Godot screens: what a screen can read, what it can ask for, and why the game refuses. A teammate built most screens on top of it."
+skills = ["C#", "Godot", "API design", "Software architecture"]
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["last-page: battle-system-markdown/42-presentation-contract.md, 576 of 595 commits are the owner's", "bridge/PresentationQueries.cs, 56 of 59 commits", "a teammate has 646 of 768 commits in presentation/, and their commits name the contract versions"]
+checked = "2026-12-26"
+verdict = "supported"
