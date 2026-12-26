@@ -1,7 +1,7 @@
 kind = "job"
 name = "Masterworks Studios"
 role = "Co-founder & Technical Designer"
-date = "Austin, TX · Jul – Dec 2026"
+date = "Austin, TX · Jul 2026 – Dec 2026"
 visibility = "public"
 repo = "Masterworks-Studios/last-page and last-page-demos (private). Review copies: /Volumes/ExtSSD/resume-review-masterworks"
 notes = "The game is The Last Page. The owner has 7,856 of about 9,500 commits, from 2026-09-15 to 2026-11-28. The first commit by the owner in masterworks-social is 2026-09-08. In the Masterworks of Horror repo the owner has 140 commits in June 2026, none in July and 13 in August, and the owner says that the team started the company and built prototypes in July, then began production in September. The project was cancelled on 2026-11-30. The owner co-founded the company. 93% of the commits credit or mention an AI agent."
@@ -37,7 +37,7 @@ checked = "2026-12-25"
 verdict = "supported"
 
 [facts.warning]
-text = "Reworked attack warnings after QA found players missed them. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex."
+text = "Reworked attack warnings that players could miss. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex."
 skills = ["Game design", "User feedback", "Godot"]
 part = "mine"
 tracks = []
@@ -57,7 +57,7 @@ checked = "2026-12-25"
 verdict = "supported"
 
 [facts.replay]
-text = "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the game state after each replayed action to catch divergence."
+text = "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the state after each replayed action."
 skills = ["C#", "Deterministic replay"]
 part = "mine"
 tracks = ["software"]
@@ -77,7 +77,7 @@ checked = "2026-12-25"
 verdict = "supported"
 
 [facts.regression]
-text = "Built a Python regression suite for coding agents. Each trial starts from the code before a past merged change, in an isolated Git worktree, and checks the patch against that change's tests and previously passing tests."
+text = "Built a Python regression suite for coding agents. Each trial starts from the code before a past merged change, in an isolated Git worktree, and checks the patch against new and existing tests."
 skills = ["Python", "Git", "Agent evaluation", "Testing"]
 part = "mine"
 tracks = ["software"]
@@ -117,7 +117,7 @@ checked = "2026-12-25"
 verdict = "supported"
 
 [facts.scanner]
-text = "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call."
+text = "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each finding and capped spending."
 skills = ["Python", "Claude Code", "Agent evaluation"]
 part = "mine"
 tracks = ["ai"]

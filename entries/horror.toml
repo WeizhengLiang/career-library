@@ -1,10 +1,10 @@
 kind = "project"
 name = "Masterworks of Horror"
 role = "Technical Designer"
-date = "USC Advanced Games Project · Spring 2026"
+date = "USC Advanced Games Project · Jan 2026 – Oct 2026"
 visibility = "public"
 repo = "Masterworks-of-Horror/MOH (private)"
-notes = "562 commits by the owner on main, from 2026-01-31 to 2026-10-14. 452 credit Claude, but the itch.io page says that no generative AI was used. The search work started in June 2026, so Spring 2026 is too narrow."
+notes = "562 commits by the owner on main, from 2026-01-31 to 2026-10-14. 452 credit Claude, but the itch.io page says that no generative AI was used."
 
 [link]
 label = "Game"

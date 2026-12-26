@@ -1,0 +1,21 @@
+kind = "project"
+name = "PolySpell"
+role = "Solo"
+date = "Unity · Jul 2024 – Dec 2024"
+visibility = "private"
+repo = "WeizhengLiang/PolySpell (public)"
+notes = "All 79 commits are the owner's. The site says winding number algorithm, but the game uses ray casting. The sweep-line file is commented out. The repo contains the paid GUI Kit Neon package, so it carries the same takedown risk as Knock Knock Alien."
+
+[link]
+label = "Play"
+url = "https://play.unity.com/en/games/1e487e88-1290-4639-9562-490eca0f9a66/polyspell-v01"
+
+[facts.shapes]
+text = "Built a solo Unity game where the player draws closed shapes to cast spells. The game finds the crossing point and every enemy inside the shape."
+skills = ["Unity", "C#", "Geometry"]
+part = "mine"
+tracks = ["gameplay"]
+visibility = "private"
+evidence = ["Assets/Scripts/PlayerController.cs: IsPointInPolygon, TransformExtraTraitIntoNormalBalls"]
+checked = "2026-12-25"
+verdict = "supported"

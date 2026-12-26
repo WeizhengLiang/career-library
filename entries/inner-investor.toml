@@ -1,0 +1,21 @@
+kind = "project"
+name = "Inner Investor"
+role = "Project Lead & Game Designer"
+date = "Team of 2 · Apr 2025 – May 2025"
+visibility = "private"
+repo = "WeizhengLiang/InnerInvestor (public)"
+notes = "The repo has one upload commit, so the history proves nothing about who did what. The 10 user tests are the owner's claim on the site, with no notes or data found."
+
+[link]
+label = "Play"
+url = "https://play.unity.com/en/games/a0472e61-4ee9-45c1-a307-1ea9ac62a5e8/inner-investor"
+
+[facts.data]
+text = "Designed and programmed a satirical investing game about bias. Moods, scenarios and endings live in JSON files, so the content can change without code."
+skills = ["Unity", "C#", "Game design", "Data-driven design"]
+part = "shared"
+tracks = ["technical-design"]
+visibility = "private"
+evidence = ["Assets/Scripts/Data/DataLoader.cs", "Assets/Resources/Data/*.json"]
+checked = "2026-12-25"
+verdict = "supported"

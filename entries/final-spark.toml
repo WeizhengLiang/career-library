@@ -1,7 +1,7 @@
 kind = "project"
 name = "Final Spark"
 role = "Technical Director"
-date = "MFA thesis · 2026–27"
+date = "MFA thesis · May 2026 – Present"
 visibility = "public"
 repo = "Final-Spark-Games/Summer-Prototype and Final-Spark-Games/summer-unity-prototype (both public)"
 notes = "The owner confirmed the title and the public name on 2026-12-25. The owner left for Austin in the summer, and continues on this project from January 2027. Commits: 2026-05-26 to 2026-08-14. The owner wrote all 53 commits of the web prototype. The owner also wrote the first Unity version, a card game with automatic battles. It was removed on 2026-08-12. The current hex auto battler is a teammate's work: about 30,000 C# lines against 477 of the owner's. Never claim the hex auto battler. AI agents are credited on 27 of the owner's 29 Unity commits."

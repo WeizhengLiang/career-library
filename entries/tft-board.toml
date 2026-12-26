@@ -1,0 +1,17 @@
+kind = "project"
+name = "TFT-style board prototype"
+role = "Solo"
+date = "Unreal Engine 5 · Jul 2025"
+visibility = "private"
+repo = "WeizhengLiang/tft-rotating-mode-sandbox (private)"
+notes = "All commits are the owner's, with no AI credit. The newest code is on branch feature/FSM-004-basic-combat-fsm, not on main. The round states are only a skeleton and combat does nothing yet, so never claim combat. GitHub shows no successful build run, so never claim the build pipeline. The README describes daily traits, co-op and live operations that do not exist: rewrite it before showing the repo."
+
+[facts.board]
+text = "Built a board in **Unreal C++** where a piece snaps to the nearest cell and lands only if the cell is free. Designers can resize the board in the editor."
+skills = ["Unreal Engine 5", "C++", "Prototyping"]
+part = "mine"
+tracks = ["technical-design", "gameplay"]
+visibility = "private"
+evidence = ["ABoardManager.cpp: OnConstruction, GetNearestCell, PlacePiece", "ASandboxPlayerController.cpp: OnGrabPressed, OnGrabReleased", "commits adfc3f8, 478ee3e, d808522"]
+checked = "2026-12-25"
+verdict = "supported"

@@ -1,0 +1,31 @@
+kind = "project"
+name = "Dungball Domination"
+role = "Gameplay Programmer"
+date = "Ludum Dare 56 · Oct 2024"
+visibility = "public"
+repo = "minnnpan/ShiKeLang (public)"
+notes = "Team of 10 in the credits. The owner made 46 of 122 commits and wrote most of the C# game code. Results from the Ludum Dare API: Humor 67th, Theme 304th, Audio 353rd, Fun 510th, Innovation 535th, Graphics 551st, Overall 688th, Mood 785th. The jam had 1,478 games. The old percentages on the portfolio page compared the ranks with all 4,182 sign-ups, not with the 1,478 submitted games."
+
+[link]
+label = "Game page"
+url = "https://ldjam.com/events/ludum-dare/56/dungball-domination"
+
+[facts.growth]
+text = "A player asked for a ball that grows. Within a week I changed the rules: **the ball grows when it collects dung and shrinks as it rolls**."
+skills = ["User feedback", "Game design", "Unity", "C#"]
+part = "mine"
+tracks = ["technical-design", "gameplay"]
+visibility = "public"
+evidence = ["ldjam.com comment 2024-10-09 and the owner's reply 2024-10-15", "commit 4dad21c, 2024-10-14"]
+checked = "2026-12-25"
+verdict = "supported"
+
+[facts.rank]
+text = "Placed **67th for Humor** among 1,478 games in a 72-hour jam, with a team of 10."
+skills = ["Teamwork"]
+part = "team"
+tracks = ["technical-design", "gameplay"]
+visibility = "public"
+evidence = ["api.ldjam.com node 401189: grade-07-result 67", "api.ldjam.com stats 395186: jam 1478"]
+checked = "2026-12-25"
+verdict = "supported"

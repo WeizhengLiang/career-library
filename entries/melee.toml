@@ -1,0 +1,31 @@
+kind = "project"
+name = "Melee combat system"
+role = "Solo"
+date = "Unity · Sep 2024 – Nov 2024"
+visibility = "private"
+repo = "WeizhengLiang/melee-combat-system (public)"
+notes = "Built on the free RPG Character Mecanim Animation Pack, which supplies movement and animations. One early commit is by another person. Damage is always 0 because the damage formula is commented out, so never claim damage or critical hits. The repo contains the animation pack: check its license."
+
+[link]
+label = "GitHub"
+url = "https://github.com/WeizhengLiang/melee-combat-system"
+
+[facts.phases]
+text = "Split each attack into **anticipation, impact and recovery**. A hit always breaks the first and last phase, and only a stronger attacker breaks the impact."
+skills = ["Unity", "C#", "Combat design", "Animation events"]
+part = "mine"
+tracks = ["technical-design", "gameplay"]
+visibility = "private"
+evidence = ["Assets/Scripts/AttackHandler.cs: TryInterruptAttack", "Assets/Scripts/DamageHandler.cs"]
+checked = "2026-12-25"
+verdict = "supported"
+
+[facts.editor]
+text = "Built a Unity editor window that sets up characters, weapons and attack points."
+skills = ["Unity", "C#", "Editor tools"]
+part = "mine"
+tracks = ["technical-design", "gameplay"]
+visibility = "private"
+evidence = ["Assets/Scripts/Editor/CharacterSetupWindow.cs", "Assets/Scripts/Editor/AttackPointSetupWindow.cs"]
+checked = "2026-12-25"
+verdict = "supported"

@@ -1,17 +1,17 @@
 kind = "project"
 name = "Game-playing AI for Masterworks of Horror"
-role = "Machine learning developer (owner must confirm the title)"
-date = "Oct 2026 (from the commits)"
-visibility = "private"
+role = "Machine Learning"
+date = "Oct 2026"
+visibility = "public"
 repo = "Local only: /Volumes/ExtSSD/dev/ML_intern_projects/MOH_God_Player_model"
-notes = "54 commits by the owner and 36 by an AI coding agent named ML Intern, from 2026-10-14 to 2026-10-18. The goal of 70% was not reached. This is the only copy found, so it needs a backup."
+notes = "The owner confirmed the title on 2026-12-25 and approved this project for the public resume. 54 commits by the owner and 36 by an AI coding agent named ML Intern, from 2026-10-14 to 2026-10-18. The goal of 70% was not reached. This is the only copy found, so it needs a backup."
 
 [facts.training]
-text = "Trained an AI to play a 1v1 card game with behavior cloning and then reinforcement learning (PPO). Its win rate against the game's hardest bot rose from **26.5% to 45.4%** over 392 test matches."
+text = "Trained an AI to play a 1v1 card game with behavior cloning and reinforcement learning (PPO). Its win rate against the game's hardest bot rose from **26.5% to 45.4%** over 392 test matches."
 skills = ["Python", "Reinforcement learning", "Model training", "Linux", "Game AI"]
 part = "mine"
-tracks = []
-visibility = "private"
+tracks = ["ai"]
+visibility = "public"
 evidence = ["reports/bc-v1.md: 104 of 392", "commit e2e46c1: 178 of 392", "reports/p202-replan-day2.md"]
 checked = "2026-12-25"
 

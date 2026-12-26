@@ -1,9 +1,12 @@
-# Schools and courses. Grades come from the resumes. Check them against the transcript.
+# Schools and courses. USC grades are checked against the transcript of 2026-12-26. Rutgers grades are not checked.
 
 [[school]]
 name = "University of Southern California"
 degree = "M.S. in Game Design and Development"
 date = "Expected May 2028"
+gpa = "3.94"
+gpa_note = "Checked against the unofficial transcript of 2026-12-26: 78.80 points over 20 units. It can change each semester."
+note = "The owner transferred from the M.S. in Computer Science. The transcript of 2026-12-26 still shows Computer Science."
 
 [[school]]
 name = "Rutgers University–New Brunswick"
@@ -16,16 +19,41 @@ grade = "A"
 note = ""
 
 [[course]]
+name = "Data Structures"
+grade = ""
+note = "Told by the owner on 2026-12-25."
+
+[[course]]
+name = "Software Methodology"
+grade = ""
+note = "Told by the owner on 2026-12-25."
+
+[[course]]
 name = "Game Engine"
 grade = "A"
-note = ""
+note = "CSCI 522, Fall 2025."
 
 [[course]]
 name = "Computer Animation and Simulation"
 grade = "A"
-note = ""
+note = "CSCI 520, Spring 2026."
 
 [[course]]
 name = "Computer Architecture"
 grade = ""
 note = "Undergraduate. The owner did not take compilers or security, so never list them."
+
+[[course]]
+name = "Game Design Workshop"
+grade = "A-"
+note = "CTIN 488, Fall 2025."
+
+[[course]]
+name = "Interactive Design and Production I"
+grade = "A"
+note = "CTIN 532, Spring 2026."
+
+[[course]]
+name = "Character Development and Storytelling for Games"
+grade = "A"
+note = "CTWR 410, Spring 2026."

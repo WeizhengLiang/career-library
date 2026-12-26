@@ -1,10 +1,10 @@
 kind = "project"
 name = "Remfall"
-role = "Multiplayer programmer (owner must confirm the title)"
+role = "Engineer"
 date = "Jun – Aug 2026 (from the commits)"
 visibility = "private"
 repo = "Night-Beach-Studios/Remfall-SummerExperiments (private, about 8 contributors)"
-notes = "Ask the studio before naming the game in public. The owner has 36 commits, all on or before 2026-08-21. Others continued the networking code after that. Commit 179798b (2026-08-21) says that no two-machine session had run yet, so do not claim tests between two machines unless the owner confirms them. Two commits credit an AI agent."
+notes = "The owner said on 2026-12-25 that the title was engineer and that the team allows them to show the game. The owner has 36 commits, all on or before 2026-08-21. Others continued the networking code after that. Commit 179798b (2026-08-21) says that no two-machine session had run yet, so do not claim tests between two machines unless the owner confirms them. Two commits credit an AI agent."
 
 [facts.world]
 text = "Built the **FishNet** networking base for a two-player co-op game in Unity. The host sends a world recipe of about 30 bytes, and each machine generates the same terrain from it."

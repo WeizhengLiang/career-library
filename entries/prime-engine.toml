@@ -1,0 +1,27 @@
+kind = "project"
+name = "Prime Engine extension"
+role = "Engine Programmer"
+date = "USC Game Engine course · Sep 2025 – Nov 2025"
+visibility = "public"
+repo = "WeizhengLiang/PEWorkspace (public)"
+notes = "All 81 commits are the owner's, from 2025-09-07 to 2025-11-21. The base engine belongs to the course, so claim only the additions. The repo publishes the whole course engine: check that the course allows it before linking to it. The owner approved it for the resumes on 2026-12-25 and will prepare to explain the code before interviews."
+
+[facts.path]
+text = "Added **A* pathfinding in C++** to a course engine. Soldiers search a navmesh of 1,600 triangles, go around obstacles and follow a smoothed path."
+skills = ["C++", "A* pathfinding", "Game AI", "Data structures", "Engine programming"]
+part = "mine"
+tracks = ["gameplay", "software"]
+visibility = "public"
+evidence = ["Code/PrimeEngine/Scene/NavmeshComponent.cpp: findTrianglePath, trianglePathToWaypoints, refreshDynamicObstacles", "ccontrollvl0.navmesh: TRIANGLE_COUNT 1600", "commits 2095641, 527b1f9, 8727718"]
+checked = "2026-12-25"
+verdict = "supported"
+
+[facts.physics]
+text = "Wrote gravity, sphere-to-box collision and camera culling, with debug lines to check each one in the scene."
+skills = ["C++", "Physics", "Rendering", "Engine programming"]
+part = "mine"
+tracks = ["gameplay", "software"]
+visibility = "public"
+evidence = ["Code/PrimeEngine/Scene/PhysicsManager.cpp: testSphereAABB, update", "Code/PrimeEngine/Scene/CameraSceneNode.cpp: frustum planes", "commits 02dfa34, 94d5fa0, 16e211b"]
+checked = "2026-12-25"
+verdict = "supported"

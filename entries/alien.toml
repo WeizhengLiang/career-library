@@ -1,0 +1,21 @@
+kind = "project"
+name = "Knock Knock Alien Is Here"
+role = "Lead Programmer & Game Designer"
+date = "20 Second Game Jam 2024 · Nov 2024 – Dec 2024"
+visibility = "private"
+repo = "WeizhengLiang/Knock-Knock-Alien-is-Here (blocked by GitHub since February 2026)"
+notes = "Team of 6. The code cannot be checked while the repo is blocked. The game page works. The site's timeline says 2023, but the jam and the page are from 2024."
+
+[link]
+label = "Play"
+url = "https://bestdtang.itch.io/knock-knock-alien-is-here"
+
+[facts.role]
+text = "Programmed a physics drag-and-drop game for a 20-second game jam, with a team of 6."
+skills = ["Unity", "C#", "Teamwork"]
+part = "shared"
+tracks = ["gameplay"]
+visibility = "private"
+evidence = ["bestdtang.itch.io/knock-knock-alien-is-here: credits list the owner for code and design"]
+checked = "2026-12-25"
+verdict = "supported"
