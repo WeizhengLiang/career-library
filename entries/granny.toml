@@ -1,0 +1,16 @@
+kind = "project"
+name = "Cookin’ Granny"
+role = "Designer & Producer"
+date = "USC · Team of 4 · Sep 2025"
+visibility = "private"
+notes = "Board game for CTIN 488, Game Design Workshop, at USC. Team of 4. The owner also made most of the physical parts, and art with AI tools. The rulebook credits all four members."
+
+[facts.playtests]
+text = "Tested five versions in one week. After players won too easily and could not tell what to avoid, the team turned a prison escape into **one shared shopping cart** that everybody steers and nobody owns."
+skills = ["Game design", "Playtesting", "Production", "Physical prototyping"]
+part = "shared"
+tracks = []
+visibility = "private"
+evidence = ["Playtest report, 2025-09-24 to 2025-09-30, iterations 1 to 5", "Rulebook version 4.0", "The owner told the roles on 2026-12-26"]
+checked = "2026-12-26"
+verdict = "supported"

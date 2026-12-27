@@ -1,7 +1,7 @@
 # Career library
 
 One place for every project, job, course, ability and story. Resumes, the portfolio and application forms take facts from here.
-This repo is private.
+This repo is public. `visibility = "private"` only keeps a fact out of exports: anyone can still read it here.
 
 | File | Holds |
 | --- | --- |

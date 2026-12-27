@@ -1,0 +1,16 @@
+kind = "job"
+name = "Bilin Planet"
+role = "Software Engineer Intern"
+date = "Shenzhen · Feb 2023 – Apr 2023"
+visibility = "public"
+notes = "The owner may name the company, title and dates, but may not describe the work. Keep every fact private."
+
+[facts.role]
+text = "Software Engineer Intern."
+skills = []
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["The owner confirmed the title and the dates on 2026-12-26"]
+checked = "2026-12-26"
+verdict = "confirmed"

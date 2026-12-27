@@ -1,0 +1,16 @@
+kind = "project"
+name = "Pathological"
+role = "Producer"
+date = "USC · Team of 4 · Nov 2025"
+visibility = "private"
+notes = "Board game for CTIN 488, Game Design Workshop, at USC. Team of 4. Final project, with set roles: designer, producer, artist and QA."
+
+[facts.playtests]
+text = "Produced a 20-minute social deduction game. Playtests showed that narrow facts exposed the liar at once, so the team chose **statements that make people tell a story**."
+skills = ["Production", "Game design", "Playtesting"]
+part = "shared"
+tracks = []
+visibility = "private"
+evidence = ["Design journal, 2025-11-08 to 2025-11-12", "Playtest report", "The owner told the role on 2026-12-26"]
+checked = "2026-12-26"
+verdict = "supported"

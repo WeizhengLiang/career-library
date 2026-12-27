@@ -1,16 +1,16 @@
 kind = "job"
 name = "Shanghai Bamboo"
 role = "Software Engineer Intern"
-date = "Aug 2023 – Feb 2024"
+date = "Shanghai · Aug 2023 – Nov 2023"
 visibility = "public"
 notes = "The owner may name the company, title and dates, but may not describe the game work. Keep every fact private. The same rule applies to Bilin Planet."
 
-[facts.launch]
-text = "Shipped Unity UI and in-game events for a mobile strategy game. Coordinated implementation with the Chengdu team during the final three weeks before launch."
-skills = ["Unity", "C#", "UI programming"]
+[facts.role]
+text = "Software Engineer Intern."
+skills = []
 part = "mine"
 tracks = []
 visibility = "private"
-evidence = ["The owner says that the work is private and belongs to the company, so no public proof exists. Add no new detail (2026-12-25)"]
-checked = "2026-12-25"
+evidence = ["The owner confirmed the title and corrected the end date on 2026-12-26"]
+checked = "2026-12-26"
 verdict = "confirmed"

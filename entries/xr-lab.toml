@@ -1,0 +1,36 @@
+kind = "job"
+name = "XR Lab, USC Iovine and Young Academy"
+role = "Research Assistant"
+date = "Jan 2026 – Jun 2026"
+visibility = "public"
+notes = "Told by the owner. No project name, demo or paper is known, so claim no result."
+
+[facts.headsets]
+text = "Integrated Unity projects with mixed reality headsets, **Apple Vision Pro and Meta Quest 3**."
+skills = ["Unity", "C#", "Apple Vision Pro", "Meta Quest 3", "XR"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = ["The owner told the title, dates, devices and software on 2026-12-26 and may describe the work in public", "no public link or file exists"]
+checked = "2026-12-26"
+verdict = "confirmed"
+
+[facts.mocap]
+text = "Recorded **motion capture with Vicon Shogun** and cleaned up the data for use in Unity."
+skills = ["Vicon Shogun", "Motion capture", "Unity"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = ["The owner told the title, dates, devices and software on 2026-12-26 and may describe the work in public", "no public link or file exists"]
+checked = "2026-12-26"
+verdict = "confirmed"
+
+[facts.lab]
+text = "Tutored students in Unity and XR, and managed the lab’s equipment."
+skills = ["Teaching", "Unity", "XR"]
+part = "mine"
+tracks = []
+visibility = "public"
+evidence = ["The owner told the title, dates, devices and software on 2026-12-26 and may describe the work in public", "no public link or file exists"]
+checked = "2026-12-26"
+verdict = "confirmed"

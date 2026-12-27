@@ -1,0 +1,16 @@
+kind = "project"
+name = "Deep Space Escape"
+role = "Designer & Producer"
+date = "USC · Team of 4 · Oct 2025"
+visibility = "private"
+notes = "Board game for CTIN 488, Game Design Workshop, at USC. Team of 4. The journal gives the owner the rules, the survey, the cards and the box. The report says that the cards and the board were made with AI."
+
+[facts.playtests]
+text = "Players said that the two teams never affected each other, so the team added **cards that push or rob the rival** on every turn, and removed a boost that nobody used."
+skills = ["Game design", "Playtesting", "Production", "Physical prototyping"]
+part = "shared"
+tracks = []
+visibility = "private"
+evidence = ["Design journal, 2025-10-20 to 2025-10-29", "Playtest report, 2025-10-27 to 2025-10-29", "The owner told the roles on 2026-12-26"]
+checked = "2026-12-26"
+verdict = "supported"

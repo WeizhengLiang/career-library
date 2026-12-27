@@ -1,0 +1,16 @@
+kind = "job"
+name = "Linghe Tech."
+role = "Software Engineer Intern"
+date = "Hangzhou · Nov 2023 – Feb 2024"
+visibility = "private"
+notes = "灵鹤科技, the developer of 武道风云, a mobile auto battler: https://www.taptap.cn/app/312927. Shanghai Bamboo is the publisher. The owner chose the short name and gave the title and dates on 2026-12-26. The full company name is not checked. Show only the company, game, title and dates until the company agrees to more."
+
+[facts.game]
+text = "Interned on 武道风云, a mobile auto battler that launched on TapTap in October 2026."
+skills = []
+part = "mine"
+tracks = []
+visibility = "private"
+evidence = ["The owner said on 2026-12-26 that 灵鹤科技 in Hangzhou developed the game and that they worked on it", "TapTap names 灵鹤科技 as the developer"]
+checked = "2026-12-26"
+verdict = "confirmed"
