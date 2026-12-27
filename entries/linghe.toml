@@ -1,9 +1,9 @@
 kind = "job"
-name = "灵鹤科技"
-role = "Intern"
-date = "Hangzhou"
+name = "Linghe Tech."
+role = "Software Engineer Intern"
+date = "Hangzhou · Nov 2023 – Feb 2024"
 visibility = "private"
-notes = "The developer of 武道风云, a mobile auto battler: https://www.taptap.cn/app/312927. Shanghai Bamboo is the publisher. The owner believes that 灵鹤科技 was the employer on paper, and has not checked it. The exact title and the dates are open, so keep this entry private."
+notes = "灵鹤科技, the developer of 武道风云, a mobile auto battler: https://www.taptap.cn/app/312927. Shanghai Bamboo is the publisher. The owner chose the short name and gave the title and dates on 2026-12-26. The full company name is not checked. Show only the company, game, title and dates until the company agrees to more."
 
 [facts.game]
 text = "Interned on 武道风云, a mobile auto battler that launched on TapTap in October 2026."

@@ -1,7 +1,7 @@
 kind = "job"
 name = "Shanghai Bamboo"
 role = "Software Engineer Intern"
-date = "Aug 2023 – Feb 2024"
+date = "Shanghai · Aug 2023 – Nov 2023"
 visibility = "public"
 notes = "The owner may name the company, title and dates, but may not describe the game work. Keep every fact private. The same rule applies to Bilin Planet."
 
@@ -11,6 +11,6 @@ skills = []
 part = "mine"
 tracks = []
 visibility = "private"
-evidence = ["The owner confirmed the title and the dates on 2026-12-26"]
+evidence = ["The owner confirmed the title and corrected the end date on 2026-12-26"]
 checked = "2026-12-26"
 verdict = "confirmed"
